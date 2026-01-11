@@ -1,0 +1,12 @@
+{
+	"name":"MoveFullStacksUpdated",
+	"author":"Devinloper",
+	"version":"2.0.0",
+	"factorio_version":"2.0",
+	"title":"Move Full Stacks 2.0",
+	"homepage":"",
+	"dependencies": [
+		"base >= 2.0"
+	],
+	"description":"Fork of Move Full Stacks updated to Factorio 2.0. https://mods.factorio.com/mod/MoveFullStacks"
+}
